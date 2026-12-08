@@ -55,9 +55,14 @@ const PortfolioSection = () => {
             Review these demonstration workflows showcasing our data transformation, verification, and formatting standards across six core operational domains.
           </p>
 
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-[11px] font-mono text-slate-600">
-            <AlertCircle className="w-3.5 h-3.5 text-[#0047AB]" />
-            <span>Demonstration showcases with realistic sample datasets to protect client confidentiality.</span>
+          <div className="flex flex-wrap items-center justify-center gap-2">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-[11px] font-mono text-slate-600">
+              <AlertCircle className="w-3.5 h-3.5 text-[#0047AB]" />
+              <span>Demonstration showcases with realistic sample datasets to protect client confidentiality.</span>
+            </div>
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-slate-200 text-[11px] font-semibold text-[#0047AB] shadow-xs">
+              <span>Leadership &amp; Quality Oversight: CEO - R.Risona</span>
+            </div>
           </div>
         </div>
 

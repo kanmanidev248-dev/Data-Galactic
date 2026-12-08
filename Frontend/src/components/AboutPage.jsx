@@ -36,6 +36,12 @@ const AboutPage = () => {
             <p className="text-sm sm:text-base text-slate-300 leading-relaxed font-normal">
               A specialized Data Management, Business Research &amp; Back-Office Outsourcing Partner helping international clients across the US, UK, Canada, Australia, and UAE eliminate administrative bottlenecks with accuracy and efficiency.
             </p>
+            <div className="pt-1 flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-[#4c8df7]/30 text-xs font-semibold text-white backdrop-blur-md">
+                <Award className="w-3.5 h-3.5 text-[#4c8df7]" />
+                <span>CEO - R.Risona</span>
+              </span>
+            </div>
           </div>
         </div>
       </div>

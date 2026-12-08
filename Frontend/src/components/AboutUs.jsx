@@ -93,6 +93,7 @@ const AboutUs = () => {
             </div>
             <div>
               <p className="text-sm font-bold text-slate-900 font-['Outfit']">DataGalactic Operations Center</p>
+              <p className="text-xs font-semibold text-[#0047AB]">CEO - R.Risona</p>
               <p className="text-xs text-slate-500">Tamil Nadu, India | Serving International Enterprises</p>
             </div>
           </div>

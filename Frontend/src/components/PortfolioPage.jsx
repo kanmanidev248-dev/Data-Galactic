@@ -33,6 +33,12 @@ const PortfolioPage = () => {
             <p className="text-sm sm:text-base text-slate-300 leading-relaxed font-normal">
               Review these demonstration project showcases illustrating our input handling, multi-stage processing workflows, and structured deliverables across data cleaning, lead generation, document conversion, and CRM maintenance.
             </p>
+            <div className="pt-1 flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-[#4c8df7]/30 text-xs font-semibold text-white backdrop-blur-md">
+                <FolderKanban className="w-3.5 h-3.5 text-[#4c8df7]" />
+                <span>CEO - R.Risona</span>
+              </span>
+            </div>
           </div>
         </div>
       </div>
