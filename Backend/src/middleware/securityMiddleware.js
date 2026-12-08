@@ -86,6 +86,12 @@ const createHelmetMiddleware = () =>
 
 // CORS policy (strict in production for Hostinger domains & local dev)
 function createCorsOptions() {
+  const envOrigins = [process.env.CLIENT_URL, process.env.ADMIN_URL]
+    .filter(Boolean)
+    .flatMap((value) => value.split(','))
+    .map((value) => value.trim())
+    .filter(Boolean);
+
   const allowedOrigins = new Set(
     [
       'http://localhost:5173',
@@ -95,8 +101,7 @@ function createCorsOptions() {
       'http://localhost:3000',
       'https://datagalactic.in',
       'https://www.datagalactic.in',
-      process.env.CLIENT_URL,
-      process.env.ADMIN_URL
+      ...envOrigins
     ].filter(Boolean)
   );
 
