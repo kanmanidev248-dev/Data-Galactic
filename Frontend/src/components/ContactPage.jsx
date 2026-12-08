@@ -36,7 +36,7 @@ const ContactPage = () => {
             <div className="pt-1 flex flex-wrap items-center gap-2">
               <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-[#4c8df7]/30 text-xs font-semibold text-white backdrop-blur-md">
                 <ShieldCheck className="w-3.5 h-3.5 text-[#4c8df7]" />
-                <span>CEO - R.Risona</span>
+                <span>Founder &amp; CEO — Risona R</span>
               </span>
             </div>
           </div>

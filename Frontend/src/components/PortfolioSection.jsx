@@ -61,7 +61,7 @@ const PortfolioSection = () => {
               <span>Demonstration showcases with realistic sample datasets to protect client confidentiality.</span>
             </div>
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-slate-200 text-[11px] font-semibold text-[#0047AB] shadow-xs">
-              <span>Leadership &amp; Quality Oversight: CEO - R.Risona</span>
+              <span>Leadership &amp; Quality Oversight: Founder &amp; CEO — Risona R</span>
             </div>
           </div>
         </div>

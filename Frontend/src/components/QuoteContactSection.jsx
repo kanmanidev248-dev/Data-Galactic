@@ -341,7 +341,7 @@ const QuoteContactSection = ({ defaultService, defaultDescription }) => {
               <div className="pt-4 border-t border-white/10 space-y-2 text-xs text-slate-300">
                 <div className="flex items-center gap-2.5">
                   <UserCheck className="w-4 h-4 text-[#4c8df7] shrink-0" />
-                  <span className="font-semibold text-white">CEO - R.Risona</span>
+                  <span className="font-semibold text-white">Founder &amp; CEO — Risona R</span>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <Building className="w-4 h-4 text-[#4c8df7] shrink-0" />
@@ -408,7 +408,7 @@ const QuoteContactSection = ({ defaultService, defaultDescription }) => {
                     </span>
                     <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-blue-50 border border-blue-200 text-[11px] font-semibold text-[#0047AB]">
                       <UserCheck className="w-3.5 h-3.5" />
-                      <span>CEO - R.Risona</span>
+                      <span>Founder &amp; CEO — Risona R</span>
                     </span>
                   </div>
                   
