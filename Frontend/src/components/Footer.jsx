@@ -181,7 +181,9 @@ const Footer = () => {
         {/* Bottom Bar: Copyright & Legal */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 text-center sm:text-left">
           <p>
-            © {currentYear} DataGalactic. All rights reserved. Data Management &amp; Business Support Outsourcing.
+            © {currentYear} DataGalactic. All rights reserved.{' '}
+            <span className="text-slate-300 mx-1">|</span>{' '}
+            <span className="font-semibold text-[#0047AB]">Founder &amp; CEO — Risona R</span>
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 sm:gap-6">
